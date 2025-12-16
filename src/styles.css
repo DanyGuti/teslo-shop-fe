@@ -1,1 +1,24 @@
-/* You can add global styles to this file, and also import other style files */
+@font-face {
+  font-family: "Montserrat";
+  src: url("/assets/fonts/montserrat-medium/Montserrat-Medium.ttf")
+    format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@theme {
+  --font-montserrat: "Montserrat", sans-serif;
+  --animate-fade-in: fade-in 0.3s ease-in-out both;
+}
+
+@import "tailwindcss";
+@plugin "daisyui";

@@ -1,0 +1,11 @@
+<h1 class="text-3xl font-bold font-montserrat mt-2">Todos los productos</h1>
+<h2 class="text-xl mb-5">Para todos los gustos</h2>
+
+<!-- <product-card/> -->
+@if (productResource.isLoading()) {
+<p>Loading...</p>
+}
+@if (productResource.value(); as products) {
+<products-list [products]="products" />
+}
+<shared-pagination [pages]="productResource.value()?.pages ?? 0" [currentPage]="paginationService.currentPage()" />
